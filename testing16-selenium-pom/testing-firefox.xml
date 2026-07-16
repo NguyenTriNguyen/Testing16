@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Test with firefox" verbose="1" parallel="false">
+    <test name="test firefox">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="device" value=""/>
+
+        <classes>
+            <class name="tests.LoginTest">
+                <methods>
+                    <include name="testLoginSuccess"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
